@@ -1,0 +1,10 @@
+{
+  "name": "ds-monorepo",
+  "private": true,
+  "packageManager": "pnpm@10.17.1",
+  "scripts": {
+    "dev:react": "pnpm -C apps/react-consumer dev",
+    "dev:vue": "pnpm -C apps/vue-consumer dev",
+    "build": "pnpm -r build"
+  }
+}
